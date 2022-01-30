@@ -116,6 +116,7 @@ Describe at least two clients or services that could use your Web API. You must 
 
 One example where our API could be used is coaching and training services. For example, the exercise coaches will benefit from our app, making workout planning and sharing with customers easier. Websites of coaches are meant for selling their coaching services, and our API provides the functionality of managing workouts and movements.
 
+Another example of clients for our API is individual persons, for example, who want to track their workouts. We provide an easily accessible API, where the user can manage the workouts or download different plans for workouts. This allows the user to get some variation in workouts, track their progress, and much more. 
 
 ## Related work
 <details>
