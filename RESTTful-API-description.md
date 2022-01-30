@@ -1,6 +1,5 @@
 # Important information for Deadline 1
 
-![](https://cdn.discordapp.com/attachments/804333247483871245/937415316034703400/27pTIFQg22uvvSqi8P8D5eUUHNzgZdAAAAAASUVORK5CYII.png)
 :bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/))*
 
 ---
@@ -84,7 +83,7 @@ A description of the main concepts for the Forum API could be:
 
 Include a diagram which shows the relations among concepts.
 
-
+![](https://cdn.discordapp.com/attachments/804333247483871245/937415316034703400/27pTIFQg22uvvSqi8P8D5eUUHNzgZdAAAAAASUVORK5CYII.png)
 
 This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
 
