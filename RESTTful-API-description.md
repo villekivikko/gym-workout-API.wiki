@@ -84,6 +84,8 @@ A description of the main concepts for the Forum API could be:
 
 Include a diagram which shows the relations among concepts.
 
+
+
 This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
 
 
