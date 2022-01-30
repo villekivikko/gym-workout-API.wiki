@@ -83,7 +83,7 @@ A description of the main concepts for the Forum API could be:
 
 <em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
 
-![](https://github.com/villekivikko/gym-workout-API/blob/main/relation.png)
+
 
 Include a diagram which shows the relations among concepts.
 
@@ -100,6 +100,7 @@ The API permits the user to add their own workouts to the database. Later on the
 can have as many workouts as they want. Each user has their own profile which collects important information such as height and weight. This
 information can be later on used to calculate health related values such as BMI. The user has the ability to have "favorite" workouts.
 
+![](https://github.com/villekivikko/gym-workout-API/blob/main/relation.png)
 
 ## API uses
 <details>
