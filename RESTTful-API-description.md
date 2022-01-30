@@ -94,7 +94,9 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2: *Write your text here and draw the diagram*
-
+The API permits the user to add their own workouts to the database. Later on the user has the ability to edit and delete their workouts. Each user
+can have as many workouts as they want. Each user has their own profile which collects important information such as height and weight. This
+information can be later on used to calculate health related values such as BMI. The user has the ability to have "favorite" workouts.
 ---
 
 ## API uses
