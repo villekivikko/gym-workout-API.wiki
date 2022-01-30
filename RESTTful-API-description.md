@@ -132,8 +132,15 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: *Write your text here*
 
+The Fitbit API is used to let third-party applications access and write data on behalf of the users. The data that the API uses is realted to health and fitness.
+
+The type of the API is pure REST. As the Fitbit API only needs to give the data to the user, it is not necessary for the server to request anything from the client. 
+
+An example client could be a smart watch that requests data from the server which will be used to give the user information about their health and well-being.  
+
+https://www.programmableweb.com/api/fitbit  
+
 https://wger.de/en/software/api  
-https://www.programmableweb.com/api/fitbit
 ---
 
 
