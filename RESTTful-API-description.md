@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: *Healthy Life Heaven consists of gym workouts, diets, and hints for a healthy life. This RestAPI allows users to GET, POST, DELETE and PUT (edit already existing) gym workout to a common database.*
 
 ---
 
