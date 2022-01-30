@@ -1,6 +1,6 @@
 # Important information for Deadline 1
 
-
+![](https://cdn.discordapp.com/attachments/804333247483871245/937415316034703400/27pTIFQg22uvvSqi8P8D5eUUHNzgZdAAAAAASUVORK5CYII.png)
 :bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/))*
 
 ---
