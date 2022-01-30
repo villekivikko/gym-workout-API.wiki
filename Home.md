@@ -1,4 +1,4 @@
-|**Programmable Web Project** <br/>   *Spring 2021*||
+|**Programmable Web Project** <br/>   *Spring 2022*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Healthy Life Heaven - Gym Workout API** |    |                       
