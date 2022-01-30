@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Healthy Life Heaven consists of gym workouts, diets, and hints for a healthy life. This RestAPI allows users to GET, POST, DELETE and PUT (edit already existing) gym workout to a common database.*
+:pencil2: *This RestAPI allows users to GET, POST, DELETE and PUT (edit) gym workouts to a common database. These features are available for all registered users, with the exception that only the creator can edit and delete their own workouts. 
+
+This API is a part of a bigger (imagined) service called Healthy Life Heaven. Healthy Life Heaven consists of gym workouts, diets, and hints for a healthy life. With this service, people can share their own workouts, diets and hints for other people to try and use.*
 
 ---
 
