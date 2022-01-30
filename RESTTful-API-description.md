@@ -144,7 +144,13 @@ An example client could be a smart watch that requests data from the server whic
 
 https://www.programmableweb.com/api/fitbit  
 
-https://wger.de/en/software/api  
+The wger Workout Manager is used to access lists of different exercises. API Key can be used to access private user created workouts. 
+
+Once again, only requests from the client and answers from the server are needed, so this API is also REST. 
+
+An example client could be calendar software that syncronizes exercise plans from the server.
+
+https://wger.de/en/software/api   
 ---
 
 
