@@ -150,7 +150,8 @@ Once again, only requests from the client and answers from the server are needed
 
 An example client could be calendar software that syncronizes exercise plans from the server.
 
-https://wger.de/en/software/api   
+https://wger.de/en/software/api  
+
 ---
 
 
