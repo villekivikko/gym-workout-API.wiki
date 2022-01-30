@@ -122,7 +122,6 @@ Find at least one API that resembles the functionality provided by yours. Explai
 
 The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
 
-https://wger.de/en/software/api
 </bloquote>
 
 </details>
@@ -133,6 +132,7 @@ https://wger.de/en/software/api
 
 :pencil2: *Write your text here*
 
+https://wger.de/en/software/api
 ---
 
 
