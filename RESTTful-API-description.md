@@ -165,8 +165,8 @@ https://wger.de/en/software/api
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Setting up github, idea planning, image sketching, wiki writing|Ville Kivikko|7h| 
+|Setting up github, idea planning, information research, wiki writing|Lassi Perälä|7h| 
+|Setting up github, idea planning, information research, wiki writing|Markus Kyllönen|7h| 
+|Presentation preparation, getting familiar with the plan and thinking of improvements|Katri Säily|2h| 
 |||| 
