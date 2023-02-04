@@ -84,9 +84,9 @@ Model for the user:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |user_id|Int|Only positive values, auto-infrementing|Used to identify unique users|Primary key, Unique||
-|username|String|Max length TBA|Username that the user prefers|| 
-|height|Float|Max height TBA|Height of the user|||
-|weight|Float|Max weight TBA|Weight of the user||| 
+|username|String|Max length TBA|Username that the user prefers|Not null|User table|
+|height|Float|Max height TBA|Height of the user|Not null||
+|weight|Float|Max weight TBA|Weight of the user|Not null|| 
 
 Model for the workouts:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
