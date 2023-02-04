@@ -104,8 +104,8 @@ Model for the movements:
 |movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Unique|Primary key|
 |workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Unique|Foreign Key (references Workout.workout_id)|
 |movement_name|String|Max length TBA|Name of the movement|Not null||
-|sets|Int|Max value TBA|Not null||
-|reps|int|Max value TBA|Not null||
+|sets|Int|Max value TBA|The number of sets|Not null||
+|reps|int|Max value TBA|The number of reps|Not null||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
