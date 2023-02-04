@@ -118,9 +118,9 @@ Describe at least two clients or services that could use your Web API. You must 
 
 :pencil2: *Write your text here*
 
-Additional services, where our API could be used are coaching and training services. For example, the exercise coaches will benefit from our app, making workout planning and sharing with customers easier. Websites of coaches are meant for selling their coaching services, and our API provides the functionality of managing workouts and movements. Also, forwarding workouts to customers is easy and effortless. 
+Additional services, where our API could be used are apps meant for coaching and training services. For example, the exercise coaches can use an app to make workout planning and sharing with customers easier. Websites of coaches are meant for selling their coaching services, and our API provides the functionality of managing workouts and movements and also making workout plans. Also, forwarding workouts to customers is easy and effortless. The app would allow the coaches to create new workouts, edit existing ones, and track their clients progress, because the clients would be sending their completed workouts through the app to the API and therefore also coaches could see them. To achieve this, the app would use the REST API to create new workouts in the database by sending a POST request. The app would also use the API to retrieve workout information for display in the app by sending GET requests. Additionally, the app could allow users to edit their workouts by sending PUT requests to the API, and delete workouts they no longer need by sending DELETE requests.
 
-Another example of clients for our API is individual persons, for example, who want to track their workouts. We provide an easily accessible API, where the user can manage the workouts or download different plans for workouts. This allows the user to get some variation in workouts, track their progress, and much more. 
+Another example is that a Fitness Social Network could use the REST API to enable users to share their workouts with other users. The service could allow users to view and "like" other users' workouts, and could also enable users to search for workouts based on categories such as bodybuilding, weight lifting, power lifting, and losing weight.
 
 ## Related work
 <details>
