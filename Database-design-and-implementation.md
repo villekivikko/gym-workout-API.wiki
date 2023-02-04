@@ -95,7 +95,6 @@ Model for the workouts:
 |workout_id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Unique|Primary key|
 |user_id|Int|Only positive values, references to the User id|Unique|Not null|Foreign key (references to User.id)|
 |workout_name|String|Max length TBA|Name of the workout|Not null||
-|movements_list|List|Maximum amount of workouts TBA|A list of movement classes|Not null||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
 
 Model for the movements:
