@@ -83,7 +83,7 @@ Model for the user:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|user_id|Int|Only positive values, auto-infrementing|Used to identify unique users|Primary key, Unique||
+|user_id|Int|Only positive values, auto-infrementing|Used to identify unique users|Unique|Primary key|
 |username|String|Max length TBA|Username that the user prefers|Not null|User table|
 |height|Float|Max height TBA|Height of the user|Not null||
 |weight|Float|Max weight TBA|Weight of the user|Not null|| 
@@ -92,7 +92,7 @@ Model for the workouts:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|workout_id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Primary key, Unique||
+|workout_id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Unique|Primary key|
 |workout_name|String|Max length TBA|Name of the workout|Not null||
 |movements_list|List|Maximum amount of workouts TBA|A list of movement classes|Not null||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
@@ -101,7 +101,7 @@ Model for the movements:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Primary key, Unique||
+|movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Unique|Primary key|
 |workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Foreign key|Workout table|
 |movement_name|String|Max length TBA|Name of the movement|Not null||
 
