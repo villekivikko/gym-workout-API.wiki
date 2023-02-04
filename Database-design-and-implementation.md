@@ -83,10 +83,10 @@ Model for the user:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|user_id|Auto-incrementing, positive|int|Used to quickly identify users||primary key|
-|username|Max length TBA|string|Username that the user prefers|| 
-|height|Max height TBA|float|Height of the user|||
-|weight|Max weight TBA|float|Weight of the user||| 
+|user_id|int|Auto-incrementing, positive|Used to quickly identify users||primary key|
+|username|string|Max length TBA|Username that the user prefers|| 
+|height|float|Max height TBA|Height of the user|||
+|weight|float|Max weight TBA|Weight of the user||| 
 
 Model for the workouts:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
