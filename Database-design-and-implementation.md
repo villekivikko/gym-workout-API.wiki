@@ -93,8 +93,8 @@ Model for the workouts:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |workout_id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Primary key, Unique||
-|workout_name|String|Max length TBA|Name of the workout|||
-|movements_list|List|Maximum amount of workouts TBA|A list of movement classes|||
+|workout_name|String|Max length TBA|Name of the workout|Not null||
+|movements_list|List|Maximum amount of workouts TBA|A list of movement classes|Not null||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
 
 Model for the movements:
@@ -103,7 +103,7 @@ Model for the movements:
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Primary key, Unique||
 |workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Foreign key|Workout table|
-|movement_name|String|Max length TBA|Name of the movement|||
+|movement_name|String|Max length TBA|Name of the movement|Not null||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
