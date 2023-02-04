@@ -82,10 +82,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|user_id(int)|||||| 
-|username(?)|||||| 
-|height(float)|||||| 
-|weight(float)|||||| 
+|user_id|int||||| 
+|username|string||||| 
+|height|float||||| 
+|weight|flaot||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
