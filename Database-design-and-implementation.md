@@ -92,10 +92,10 @@ Model for the workouts:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|||||||
-|||||||
-|||||||
-|||||||
+|workout_id|int|||||
+|workout_name|string|||||
+|main_workout||||||
+|secondary_workout||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
