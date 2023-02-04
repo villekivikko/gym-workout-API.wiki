@@ -83,19 +83,19 @@ Model for the user:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|user_id|int|Auto-incrementing, positive|Used to quickly identify users||primary key|
-|username|string|Max length TBA|Username that the user prefers|| 
-|height|float|Max height TBA|Height of the user|||
-|weight|float|Max weight TBA|Weight of the user||| 
+|user_id|Int|Only positive values, auto-infrementing|Used to quickly identify users||primary key|
+|username|String|Max length TBA|Username that the user prefers|| 
+|height|Float|Max height TBA|Height of the user|||
+|weight|Float|Max weight TBA|Weight of the user||| 
 
 Model for the workouts:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|workout_id|int|||||
-|workout_name|string|||||
-|main_workout||||||
-|secondary_workout||||||
+|workout_id|Int|Only positive values, auto-infrementing||||
+|workout_name|String|Max length TBA||||
+|main_movement||||||
+|secondary_movemenet||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
