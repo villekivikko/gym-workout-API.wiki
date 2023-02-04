@@ -85,7 +85,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |user_id||int||||
 |username||string||| 
 |height||float||||
-|weight||flaot|||| 
+|weight||float|||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
