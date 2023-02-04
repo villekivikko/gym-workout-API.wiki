@@ -79,6 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+Model for the user:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -86,6 +87,15 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |username|Max length TBA|string|Username that the user prefers|| 
 |height|Max height TBA|float|Height of the user|||
 |weight|Max weight TBA|float|Weight of the user||| 
+
+Model for the workouts:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|||||||
+|||||||
+|||||||
+|||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
