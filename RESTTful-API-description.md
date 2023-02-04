@@ -100,7 +100,7 @@ The API permits the user to add their own workouts to the database. Later on the
 can have as many workouts as they want. Each user has their own profile which collects important information such as height and weight. This
 information can be later on used to calculate health related values such as BMI. The user has the ability to have "favorite" workouts.
 
-![](https://github.com/villekivikko/gym-workout-API/blob/main/relation.png)
+![](https://github.com/villekivikko/gym-workout-API/blob/main/relation.PNG)
 
 ## API uses
 <details>
