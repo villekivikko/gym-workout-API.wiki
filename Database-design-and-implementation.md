@@ -84,7 +84,7 @@ Model for the user:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |user_id|Int|Only positive values, auto-infrementing|Used to identify unique users|Unique|Primary key|
-|username|String|Max length TBA|Username that the user prefers|Not null|User table|
+|username|String|Max length TBA|Username that the user prefers|Not null||
 |height|Float|Max height TBA|Height of the user|Not null||
 |weight|Float|Max weight TBA|Weight of the user|Not null|| 
 
@@ -102,7 +102,7 @@ Model for the movements:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Unique|Primary key|
-|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Foreign key|Workout table|
+|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to||Foreign Key (references Workout.workout_id)|
 |movement_name|String|Max length TBA|Name of the movement|Not null||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
