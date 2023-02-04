@@ -102,7 +102,7 @@ Model for the movements:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Unique|Primary key|
-|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to||Foreign Key (references Workout.workout_id)|
+|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Unique|Foreign Key (references Workout.workout_id)|
 |movement_name|String|Max length TBA|Name of the movement|Not null||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
