@@ -94,8 +94,7 @@ Model for the workouts:
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |workout_id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Primary key, Unique||
 |workout_name|String|Max length TBA|Name of the workout|||
-|main_movement|Class|||||
-|secondary_movemenet|Class|||||
+|mevements|Class|||||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
