@@ -93,7 +93,7 @@ Model for the workouts:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |workout_id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Unique|Primary key|
-|user_id|Int|Only positive values, references to the User id|Unique|Not null|Foreign key (references to User.id)|
+|user_id|Int|Only positive values, references to the User id|id of the User|Not null|Foreign key (references to User.id)|
 |workout_name|String|Max length TBA|Name of the workout|Not null||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
 
@@ -102,7 +102,7 @@ Model for the movements:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Unique|Primary key|
-|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Unique|Foreign Key (references Workout.workout_id)|
+|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Not null|Foreign Key (references Workout.workout_id)|
 |movement_name|String|Max length TBA|Name of the movement|Not null||
 |sets|Int|greater than 0|The number of sets|Not null||
 |reps|int|greater than 0|The number of reps|Not null||
