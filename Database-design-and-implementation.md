@@ -83,27 +83,29 @@ Model for the user:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Int|Only positive values, auto-infrementing|Used to identify unique users|Unique|Primary key|
-|username|String|Max length TBA|Username that the user prefers|Not null||
-|height|Float|Max height TBA|Height of the user|Not null||
-|weight|Float|Max weight TBA|Weight of the user|Not null|| 
+|id|Int|Only positive values, auto-incrementing|Used to identify unique users|Unique|Primary key|
+|username|String|Max length 64 char|Username that the user prefers|Not null||
+|height|Float|-|Height of the user|Not null||
+|weight|Float|-|Weight of the user|Not null||
+|bmi|Float|-|Calculated bmi for the user|Nullable|| 
+|mean_bmi|Float|-|Mean bmi of all users|Nullable|| 
 
 Model for the workouts:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|workout_id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Unique|Primary key|
-|user_id|Int|Only positive values, references to the User id|id of the User|Not null|Foreign key (references to User.id)|
-|workout_name|String|Max length TBA|Name of the workout|Not null||
+|id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Unique|Primary key|
+|user_id|Int|Only positive values, references to the User id|id of the User|Nullable|Foreign key (pointing to User.id)|
+|workout_name|String|Max length 64 char|Name of the workout|Not null||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
 
 Model for the movements:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|movement_id|Int|Only positive values, auto-incrementing|Used to identiy unique movements|Unique|Primary key|
-|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Not null|Foreign Key (references Workout.workout_id)|
-|movement_name|String|Max length TBA|Name of the movement|Not null||
+|id|Int|Only positive values, auto-incrementing|Used to identify unique movements|Unique|Primary key|
+|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Nullable|Foreign Key (pointing to Workout.workout_id)|
+|movement_name|String|Max length 64 char|Name of the movement|Not null||
 |sets|Int|greater than 0|The number of sets|Not null||
 |reps|int|greater than 0|The number of reps|Not null||
 
