@@ -152,7 +152,7 @@ Model for the movements:
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Database design, implementation, testing|Markus Kyllönen|15h| 
 |||| 
 |||| 
 |||| 
