@@ -153,7 +153,7 @@ Model for the movements:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database design, implementation, testing|Markus Kyllönen|15h| 
-|||| 
+|Database design, Database models, Implementation review|Lassi Perälä|10h| 
 |||| 
 |||| 
 |||| 
