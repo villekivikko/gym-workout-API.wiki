@@ -80,7 +80,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 :pencil2: *The table can have the following structure*
 
 **Model for the user:**  
-This model contains information related to each user of the api. Each user has their own id as a primary key. The user model will be further used by the Workout model.
+This model contains information related to each user of the API. Each user has their own id as a primary key. The user model will be further used by the Workout model to identify which workouts belong to each user.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
