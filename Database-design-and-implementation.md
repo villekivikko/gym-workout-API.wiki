@@ -79,7 +79,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-Model for the user:
+**Model for the user:**
+This model contains information related to each user of the api. Each user has their own id as a primary key. The user model will be further used by the Workout model.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -90,7 +91,8 @@ Model for the user:
 |bmi|Float|-|Calculated bmi for the user|Nullable|| 
 |mean_bmi|Float|-|Mean bmi of all users|Nullable|| 
 
-Model for the workouts:
+**Model for the workouts:**
+The next model is for the workouts of each user. Each user can have any amount of workouts. The workouts contain specific information about the workout and also movements from the movements model.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -99,7 +101,8 @@ Model for the workouts:
 |workout_name|String|Max length 64 char|Name of the workout|Not null||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
 
-Model for the movements:
+**Model for the movements:**
+This model contains the information related to each movement in a workout. This information will be quite simple; name of the movement, sets and reps will be listed here.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
