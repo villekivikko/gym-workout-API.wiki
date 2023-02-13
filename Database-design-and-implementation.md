@@ -111,7 +111,7 @@ Model for the movements:
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![](https://github.com/villekivikko/gym-workout-API/blob/main/database_relation1.png)
+![](https://github.com/villekivikko/gym-workout-API/blob/main/database_relationn.png)
 ---
 
 ## Database implementation
