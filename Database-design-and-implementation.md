@@ -155,7 +155,7 @@ This model contains the information related to each movement in a workout. This 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database design, implementation, testing|Markus Kyllönen|15h| 
+|Database design, drawing diagram, implementation, testing|Markus Kyllönen|15h| 
 |Database design, Database models, Implementation review|Lassi Perälä|10h| 
 |||| 
 |||| 
