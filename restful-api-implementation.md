@@ -56,8 +56,11 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|user collection     | api/users/             |    collection of users                  |                |             |
+|user item     |        api/users/{user}/     |       individual user            |                      |            |
+|workouts by user      | api/users/{user}/workouts/             |    collection of workouts by the user         |                  |         |
+|workout     |     api/users/{user}/workouts/{workout}/        |    a single workout in the user collection          |              |          |
+|movement item    |     api/users/{user}/workouts/{workout}/{movement}     |   a single movement in the workout |               |            |
 
 ---
 
