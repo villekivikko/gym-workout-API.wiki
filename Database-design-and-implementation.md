@@ -156,6 +156,7 @@ This model contains the information related to each movement in a workout. This 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database design, drawing diagram, implementation, testing|Markus Kyllönen|15h| 
+|Database design, drawing diagram, implementation and testing|Ville Kivikko|12h| 
 |Database design, Database models, Implementation review|Lassi Perälä|10h| 
 |Database design, documentation, testing|Katri Säily|11h| 
 |||| 
