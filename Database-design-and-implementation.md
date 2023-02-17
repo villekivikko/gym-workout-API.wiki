@@ -86,10 +86,10 @@ This model contains information related to each user of the API. Each user has t
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Int|Only positive values, auto-incrementing|Used to identify unique users|Unique|Primary key|
 |username|String|Max length 64 char|Username that the user prefers|Not null||
-|height|Float|-|Height of the user|Not null||
-|weight|Float|-|Weight of the user|Not null||
-|bmi|Float|-|Calculated bmi for the user|Nullable|| 
-|mean_bmi|Float|-|Mean bmi of all users|Nullable|| 
+|height|Float|greater than 0|Height of the user|Not null||
+|weight|Float|greater than 0|Weight of the user|Not null||
+|bmi|Float|greater than 0|Calculated bmi for the user|Nullable|| 
+|mean_bmi|Float|greater than 0|Mean bmi of all users|Nullable|| 
 
 **Model for the workouts:**  
 The next model is for the workouts of each user. Each user can have any amount of workouts. The workouts contain specific information about the workout and also movements from the movements model.
