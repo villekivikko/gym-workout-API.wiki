@@ -85,7 +85,7 @@ This model contains information related to each user of the API. Each user has t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Int|Only positive values, auto-incrementing|Used to identify unique users|Unique|Primary key|
-|username|String|Max length 64 char|Username that the user prefers|Not null||
+|username|String|Max length 64 char|Username that the user prefers|Unique, not null||
 |height|Float|greater than 0|Height of the user|Not null||
 |weight|Float|greater than 0|Weight of the user|Not null||
 |bmi|Float|greater than 0|Calculated bmi for the user|Nullable|| 
