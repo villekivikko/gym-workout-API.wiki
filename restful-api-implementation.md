@@ -60,7 +60,7 @@ A list of all implemented resources. Consider that you do not need to implement 
 |user item|api/users/{user}/|individual user|GET, POST, PUT, DELETE|yes|
 |workouts by user| api/users/{user}/workouts/|collection of workouts by the user|GET, POST|yes|
 |workout item|api/users/{user}/workouts/{workout}/|a single workout in the user collection|GET, POST, PUT, DELETE|yes|
-|movement item|api/users/{user}/workouts/{workout}/{movement}|a single movement in the workout |GET, POST, DELETE|yes|
+|movement item|api/users/{user}/workouts/{workout}/{movement}/|a single movement in the workout |GET, POST, DELETE|yes|
 |all movements|api/movements/|predefined movements from which the user can create a workout|GET|yes|
 
 ---
