@@ -97,7 +97,7 @@ The next model is for the workouts of each user. Each user can have any amount o
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Int|Only positive values, auto-incrementing|Used to identiy unique workouts|Unique|Primary key|
-|user_id|Int|Only positive values, references to the User id|id of the User|Nullable|Foreign key (pointing to User.id)|
+|user_id|Int|Only positive values, references to the User id|id of the User|Not Null|Foreign key (pointing to User.id)|
 |workout_name|String|Max length 64 char|Name of the workout|Not null||
 |favorite|Boolean|Either True or False|Work out is either user's favorite or not|False by default||
 
