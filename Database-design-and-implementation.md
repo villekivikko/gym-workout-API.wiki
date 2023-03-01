@@ -107,7 +107,7 @@ This model contains the information related to each movement in a workout. This 
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Int|Only positive values, auto-incrementing|Used to identify unique movements|Unique|Primary key|
-|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Nullable|Foreign Key (pointing to Workout.workout_id)|
+|workout_id|Int|Only positive values, references workout_id|Used to identify the workout this movement is related to|Not null|Foreign Key (pointing to Workout.workout_id)|
 |movement_name|String|Max length 64 char|Name of the movement|Not null||
 |sets|Int|greater than 0|The number of sets|Not null||
 |reps|int|greater than 0|The number of reps|Not null||
