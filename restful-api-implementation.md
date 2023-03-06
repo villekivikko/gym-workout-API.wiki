@@ -240,7 +240,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|||| 
+|Pytest learning, Program layout refactoring, code review, implementation, testing|Lassi Perälä|20h| 
 |||| 
 |||| 
 
