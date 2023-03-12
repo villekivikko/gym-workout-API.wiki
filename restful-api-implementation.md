@@ -152,7 +152,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-**Addressability:  **
+**Addressability:**  
 All of the resources of the API have their own unique identifiers (URI) that can be used to access and modify the resources. These URIs are:  
 /api/users/  
 /api/users/{user}/  
@@ -160,7 +160,7 @@ All of the resources of the API have their own unique identifiers (URI) that can
 /api/users/{user}/workouts/{workout}/  
 /api/users/{user}/workouts/{workout}/{movement}/  
 
-**Uniform interface:  **
+**Uniform interface:**  
 The API has an uniform interface that is consistent across all of the resources including HTTP methods (GET, POST, PUT, DELETE) for different actions.
 
 Examples:  
@@ -182,7 +182,7 @@ DELETE /api/users/{user}/workouts/{workout}/ - Deletes certain workout item
 GET /api/users/{user}/workouts/{workouts}/{movement}/ - Retrieves information related to certain movement item  
 DELETE /api/users/{user}/workouts/{workouts}/{movement}/ - Deletes certain movement item 
   
-**Statelessness:  **
+**Statelessness:**  
 All of the requests of the API are independent and self-contained. All of the necessary and important information are included in the requests theirselves. The server does not rely on previous requests or certain states to process the requests.
 ---
 
