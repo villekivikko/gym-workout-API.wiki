@@ -184,6 +184,7 @@ DELETE /api/users/{user}/workouts/{workouts}/{movement}/ - Deletes certain movem
   
 **Statelessness:**  
 All of the requests of the API are independent and self-contained. All of the necessary and important information are included in the requests theirselves. The server does not rely on previous requests or certain states to process the requests.
+
 ---
 
 ## Extras
