@@ -291,6 +291,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Pytest learning, Program layout refactoring, Code review, Implementation, Testing, Code coverages|Lassi Perälä|20h| 
 |Resource design, Program layout refactoring, Implementation of software & tests, Testing, Wiki report writing, Code reviewing, Code optimization (improving code quality based on pylint warnings)|Markus Kyllönen|35-40h| 
+|Program layout refactoring, Implementation of software and tests, Testing, Wiki report writing, Code reviewing, Test coverage improvements, Test fixes|Ville Kivikko|25h| 
 |||| 
 |||| 
 
