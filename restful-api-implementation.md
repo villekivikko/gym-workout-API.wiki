@@ -152,16 +152,16 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-*Addressability*  
+##Addressability  
 All of the resources of the API have their own unique identifiers (URI) that can be used to access and modify the resources.
 
 /api/users/  
 /api/users/user1/workouts/  
 /api/users/user1/workouts/workout1/  
 
-*Uniform interface*  
+##Uniform interface   
 
-*Statelessness*
+##Statelessness
 ---
 
 ## Extras
