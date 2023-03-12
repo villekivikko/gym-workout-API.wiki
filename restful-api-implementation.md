@@ -201,6 +201,7 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
+
 JSON schemas are used to validate relevant fields in all three models of our project as follows:
 
 User model fields to validate:
