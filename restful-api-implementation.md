@@ -183,6 +183,8 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
+In this implementation, URL converters are used for User ands Workout resources. Their purpose is to convert strings to Python types and the other way around. Because the Movement resource does not have a globally unique identifier, converter is not needed.
+
 ---
 
 ### Schema Validation
@@ -199,6 +201,22 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
+JSON schemas are used to validate relevant fields in all three models of our project as follows:
+
+User model fields to validate:
+  - username (type: must be string)
+  - height (type: must be number, either int or float. Will be converted to float in implementation)
+  - weight (type: must be number, either int or float. Will be converted to float in implementation)
+
+Workout model fields to validate:
+  - workout_name (type: must be string)
+  - favorite (type: must be boolean)
+
+Movement model fields to validate:
+  - movement_name (type: must be string)
+  - sets (type: must be int)
+  - reps (type: must be int)
+
 
 ---
 
