@@ -170,3 +170,17 @@ https://wger.de/en/software/api
 |Setting up github, idea planning, information research, wiki writing|Markus Kyllönen|7h| 
 |Presentation preparation, getting familiar with the plan and thinking of improvements|Katri Säily|2h| 
 |||| 
+
+## Meeting notes from the first meeting
+
+**Description & concept**
+* The idea is functional and something that we can execute for this course
+* The description of the concept is okay but the diagram needs improvements. For example the relations between concepts should be drawn more precisely.
+* Gym workouts with movements and user favorites are considered to be enough as the scope of this project 
+
+**Use cases**
+* The initial use cases are out of scope because they are describing the persons using them rather than the apps using the API.
+* We should add a second client that is algorithmic so it fetches data from the API and aggregates it somehow 
+
+**Related work**
+* Nothing to correct there
