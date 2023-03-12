@@ -161,3 +161,12 @@ This model contains the information related to each movement in a workout. This 
 |Database design, documentation, testing|Katri Säily|11h| 
 |||| 
 |||| 
+
+## Meeting notes from the second meeting
+**Database tables**
+* User names should be unique, otherwise okay
+
+**Database implementation**
+* BMI should be declared as property so it can be used like 'user.bmi'
+* The installation of requirements does not work properly, needs to be fixed (the command was pip freeze, that only creates the file)
+* We forgot to commit our latest changes for the github so need to fix that before the next meeting
