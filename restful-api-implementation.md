@@ -167,20 +167,20 @@ Examples:
 GET /api/users/ - Retrieves the list of users  
 POST /api/users/ - Adds a new user 
 
-GET /api/users/{user}/ - Retrieves the user information 
-PUT /api/users/{user}/ - Edits the information of certain user
-DELETE /api/users/{user}/ - Deletes the certain user
+GET /api/users/{user}/ - Retrieves the user information  
+PUT /api/users/{user}/ - Edits the information of certain user  
+DELETE /api/users/{user}/ - Deletes the certain user  
 
-GET /api/users/{user}/workouts/ - Retrieves the workouts of certain user
-POST /api/users/{user}/workouts/ - Adds workout item to the workout collection
+GET /api/users/{user}/workouts/ - Retrieves the workouts of certain user  
+POST /api/users/{user}/workouts/ - Adds workout item to the workout collection  
 
 GET /api/users/{user}/workouts/{workout}/ - Retrieves the collection of workouts related to certain user  
 POST /api/users/{user}/workouts/{workout}/ - Adds a new movement item  
-PUT /api/users/{user}/workouts/{workout}/ - Edits certain movement item 
+PUT /api/users/{user}/workouts/{workout}/ - Edits certain movement item  
 DELETE /api/users/{user}/workouts/{workout}/ - Deletes certain workout item  
 
 GET /api/users/{user}/workouts/{workouts}/{movement}/ - Retrieves information related to certain movement item  
-DELETE /api/users/{user}/workouts/{workouts}/{movement}/ - Deletes certain movement item 
+DELETE /api/users/{user}/workouts/{workouts}/{movement}/ - Deletes certain movement item  
   
 **Statelessness:**  
 All of the requests of the API are independent and self-contained. All of the necessary and important information are included in the requests theirselves. The server does not rely on previous requests or certain states to process the requests.
