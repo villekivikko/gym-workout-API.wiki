@@ -183,7 +183,7 @@ GET /api/users/{user}/workouts/{workouts}/{movement}/ - Retrieves information re
 DELETE /api/users/{user}/workouts/{workouts}/{movement}/ - Deletes certain movement item  
   
 **Statelessness:**  
-All of the requests of the API are independent and self-contained. All of the necessary and important information are included in the requests theirselves. The server does not rely on previous requests or certain states to process the requests.
+All of the requests of the API are independent and self-contained. All of the necessary and important information are included in the requests theirselves. The server does not rely on previous requests during the processing.
 
 ---
 
