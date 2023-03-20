@@ -77,6 +77,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 **Friendly competitions between users**  
+  
 The thing that our project was lacking the most was the absence of features that compare the users and their workouts and movements between each other. 
 It would be nice to implement different competitions for the users. For example, the users would be informed that a workout competition will start on a certain day. The users that are interested in joining the competition would then apply for the competition. After this the workouts of the users could be tracked during a time period from the beginning date to the ending date of the competiton. The winner of the workout competition would be the user that worksout the most.  
 
