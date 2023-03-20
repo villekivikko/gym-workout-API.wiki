@@ -157,6 +157,16 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
+**Difficult parts**  
+
+The environments used and the flask itself sometimes caused difficulties. As the group contained four groupmembers, we had sometimes issues getting the exact same code ran. In multiple occasions, especially database related populations etc. worked differently for certain group members. These issues were usually solved by remaking the environments for the code. It is a bit unfair to state this as a difficulty related to the project. It could have been just because of our low experience working with APIs.  
+
+Some of the test cases were a bit hard to implement. Espacially tests related to POST and PUT methods. While playing around with the project through "Talend API tester", especially error codes "400" and "415" seemed to pop up quite inconsistently. However, after we got more familiar with schema validator, these difficulties were solved.  
+    
+**Easy parts**  
+
+The easiest parts of the project were related to the running of the coverage and testing tools provided. Everything related to the topic was well explained and quite straight forward. There is no need to forcefully make this topic more difficult though. It was interesting to spend some time understanding why certain code is not being run in the coverage tests. In pytests it was interesting to see why the warnings are reasonable to fix even though the project builds fine.
+
 ---
 <details>
 <summary>
