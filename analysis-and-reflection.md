@@ -231,6 +231,6 @@ Some of the evaluation criteria are a bit vague and does not always explain what
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Reflection, feedback|Markus Kyllönen|0.5h| 
-||Lassi Perälä|| 
+|Reflection, feedback|Lassi Perälä|1.5h| 
 |Reflection, feedback|Ville Kivikko|1h| 
 ||Katri Säily|| 
