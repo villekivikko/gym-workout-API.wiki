@@ -126,7 +126,17 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+**More designing work before rushing into coding**  
+
+This is something that every single programmer is most likely familiar with. There were multiple occasions where time could have been saved by allocating more time into discussing and designing the implementations that we are going to do next. This lesson was learnt especially while working on the database design.  
+
+**Using the project model provided by the course straight from the beginning**  
+
+Once again, some planning and research would have solved this issue instantly. We started off making the project on a template that made sense to us (everything is located in the same file). While getting further in the project, it ended up being essential to refactor the code to fit the project model. The refactoring was not that complicated task and it was handled quite shortly, but obviously some time could have still been saved.  
+
+**The multiple meetings seen in the working life are mandatory**  
+
+Sometimes it feels like going into multiple meetings and feature related kick-offs in the working life is unnecessary. This course helped with understanding that this "wasted time" might actually end up saving A LOT of time. During the course the schedule was bearable and our lack of pre-code meetings wasn't the end of the world. However, it might give a company significant financial benefits if the projects are finished on/before deadlines. 
 
 
 
@@ -165,17 +175,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-**More designing work before rushing into coding**  
-
-This is something that every single programmer is most likely familiar with. There were multiple occasions where time could have been saved by allocating more time into discussing and designing the implementations that we are going to do next. This lesson was learnt especially while working on the database design.  
-
-**Using the project model provided by the course straight from the beginning**  
-
-Once again, some planning and research would have solved this issue instantly. We started off making the project on a template that made sense to us (everything is located in the same file). While getting further in the project, it ended up being essential to refactor the code to fit the project model. The refactoring was not that complicated task and it was handled quite shortly, but obviously some time could have still been saved.  
-
-**The multiple meetings seen in the working life are mandatory**  
-
-Sometimes it feels like going into multiple meetings and feature related kick-offs in the working life is unnecessary. This course helped with understanding that this "wasted time" might actually end up saving A LOT of time. During the course the schedule was bearable and our lack of pre-code meetings wasn't the end of the world. However, it might give a company significant financial benefits if the projects are finished on/before deadlines.  
+ 
 
 ## Comments about the course
 
