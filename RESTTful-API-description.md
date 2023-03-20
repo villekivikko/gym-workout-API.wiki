@@ -122,6 +122,8 @@ Additional services, where our API could be used are apps meant for coaching and
 
 Another example is that a Fitness Social Network could use the REST API to enable users to share their workouts with other users. The service could allow users to view and "like" other users' workouts, and could also enable users to search for workouts based on categories such as bodybuilding, weight lifting, power lifting, and losing weight.
 
+The API could also be used by a service, that can use GET to retrieve user data like workout history and user information. This service could be a health and fitness app that gives the users personalized workout plans based on their goals, height, weight and previous workout history. The Gym workout API could be used in this case to access a database of existing workouts and allow users to create workouts and share them with others. This service could also be combined with other services like calorie tracking or diet planning. 
+
 ## Related work
 <details>
 <summary>
