@@ -230,7 +230,7 @@ Some of the evaluation criteria are a bit vague and does not always explain what
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Markus Kyllönen|| 
+|Reflection, feedback|Markus Kyllönen|0.5h| 
 ||Lassi Perälä|| 
 |Reflection, feedback|Ville Kivikko|1h| 
 ||Katri Säily|| 
