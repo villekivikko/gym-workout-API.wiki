@@ -81,15 +81,15 @@ Explain how you would improve your RESTful API and your client application. Try 
 The thing that our project was lacking the most was the absence of features that compare the users and their workouts and movements between each other. 
 It would be nice to implement different competitions for the users. For example, the users would be informed that a workout competition will start on a certain day. The users that are interested in joining the competition would then apply for the competition. After this the workouts of the users could be tracked during a time period from the beginning date to the ending date of the competiton. The winner of the workout competition would be the user that worksout the most.  
 
-On first glance, the implementation feels quite simple. A new integer table called e.g. "competition" and boolean table called e.g. "joined_competition" could be added to the user resource. During the competition time period, the workouts of users that have applied for the competition ("joined_competition" table set as "true") would be counted in the "competitions" table. The competition users would then be compared between each others and the user with the highest value in the "competition" table would win the competition.
+On first glance, the implementation feels quite simple. A new integer table called e.g. "competition" and boolean table called e.g. "joined_competition" could be added to the user resource. During the competition time period, the workouts of users that have applied for the competition ("joined_competition" table set as "true") would be counted in the "competitions" table. The competition users would then be compared between each others and the user with the highest value in the "competition" table would win the competition.  
+
+**General averages of the Users**
+  
+It would have also been interesting to make more detailed calculations between the users. The idea of a BMI calculator has been explained in the earlier deadlines. However, the idea of the BMI calculator could be further enhanced into calculating the averages of information such as user's heights and weights. It could be possible to collect more data related to the users. This data could be for example, the age of the user.  
 
 **Client for the API**  
   
 The course had to be completed at slightly faster speed for our group so unfortunately we did not have enough time to implemet the Client for the API. It would have been extremely fascinating to get the API working on a more user friendly GUI.
-
-**General averages of the Users**
-  
-It would have also been interesting to make more detailed calculations between the users. The idea of a BMI calculator has been explained in the earlier deadlines. However, the idea of the BMI calculator could be further enhanced into calculating the averages of information such as user's heights and weights. It could be possible to collect more data related to the users. This data could be for example, the age of the user. 
 
 ## Lessons learnt
 
