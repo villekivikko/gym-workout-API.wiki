@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+**Friendly competitions between users**
 
 
 
