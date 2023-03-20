@@ -83,6 +83,13 @@ It would be nice to implement different competitions for the users. For example,
 
 On first glance, the implementation feels quite simple. A new integer table called e.g. "competition" and boolean table called e.g. "joined_competition" could be added to the user resource. During the competition time period, the workouts of users that have applied for the competition ("joined_competition" table set as "true") would be counted in the "competitions" table. The competition users would then be compared between each others and the user with the highest value in the "competition" table would win the competition.
 
+**Client for the API**  
+  
+The course had to be completed at slightly faster speed for our group so unfortunately we did not have enough time to implemet the Client for the API. It would have been extremely fascinating to get the API working on a more user friendly GUI.
+
+**General averages of the Users**
+  
+It would have also been interesting to make more detailed calculations between the users. The idea of a BMI calculator has been explained in the earlier deadlines. However, the idea of the BMI calculator could be further enhanced into calculating the averages of information such as user's heights and weights. It could be possible to collect more data related to the users. This data could be for example, the age of the user. 
 
 ## Lessons learnt
 
