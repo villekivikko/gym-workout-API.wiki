@@ -64,6 +64,8 @@ Include a state diagram of your application, in which each resource is a state. 
 
 :pencil2: *Draw here your state machine diagram*
 
+![](https://github.com/villekivikko/gym-workout-API/blob/main/state_diagram.png)
+
 ---
 
 ## API design
