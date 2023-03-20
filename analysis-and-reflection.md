@@ -209,6 +209,7 @@ Exercises with automatic checkings are always nice. You get instant feedback abo
 It would be better however if all of the exercises were instantly open. The participants that want to proceed in the course on their own speed (especially faster) could benefit if all of the exercises were open instantly. If the participant works full-time, the possibility of "speed run" the exercises in a weekend or two (or whenever there's time) would be nice. Deadlines could and should still be a thing. 
 
 Some of the evaluation criteria are a bit vague and does not always explain what is really wanted. These things then clarify at the meetings, and require coming back to them if more points are wanted.
+
 ---
 <details>
 <summary>
