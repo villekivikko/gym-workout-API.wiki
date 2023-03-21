@@ -233,4 +233,4 @@ Some of the evaluation criteria are a bit vague and does not always explain what
 |Reflection, feedback|Markus Kyllönen|0.5h| 
 |Reflection, feedback|Lassi Perälä|1.5h| 
 |Reflection, feedback|Ville Kivikko|1h| 
-||Katri Säily|| 
+|Reflection, feedback|Katri Säily|0.5h| 
