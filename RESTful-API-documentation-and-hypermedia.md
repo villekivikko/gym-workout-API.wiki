@@ -126,7 +126,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Improvements to previous sections, creating documentation yaml file|Katri Säily|5 h| 
+|Improvements to previous sections, creating documentation yaml file|Katri Säily|6 h| 
 |Improving code, creating state machine diagram|Markus Kyllönen|4 h| 
 |Improving code, writing documentation & reflection|Ville Kivikko|4.5 h| 
 |Improvements to previous sections, writing documentation & reflection|Lassi Perälä|5 h| 
