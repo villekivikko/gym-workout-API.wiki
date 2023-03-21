@@ -101,7 +101,7 @@ For all resources you must cover:
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
 
-
+https://github.com/villekivikko/gym-workout-API/blob/main/gymworkoutapi/doc/documentation.yml
 ---
 
 ## Hypermedia Implementation
