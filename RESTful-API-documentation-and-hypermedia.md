@@ -126,7 +126,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Updating wiki, creating documentation yaml file|Katri Säily|4 h| 
+|Updating wiki, creating documentation yaml file|Katri Säily|5 h| 
 |||| 
 |||| 
 |||| 
